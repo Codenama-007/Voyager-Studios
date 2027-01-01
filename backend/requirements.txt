@@ -2,5 +2,8 @@ fastapi
 uvicorn
 pydantic
 langchain-ollama
+langchain-text-splitters
+rank-bm25
+numpy
 fastembed
 pymongo

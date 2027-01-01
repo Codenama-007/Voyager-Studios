@@ -15,6 +15,7 @@ export default function Chat() {
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState("");
   const [pending, setPending] = useState(false);
+  const [streamingId, setStreamingId] = useState<number | null>(null);
   const [error, setError] = useState("");
   const nextId = useRef(1);
   const logRef = useRef<HTMLDivElement>(null);
@@ -47,21 +48,51 @@ export default function Chat() {
         throw new Error(`Chat request failed with status ${response.status}`);
       }
 
-      const data: { role?: unknown; content?: unknown } = await response.json();
-
-      if (data.role !== "assistant" || typeof data.content !== "string") {
-        throw new Error("Invalid chat response");
+      if (!response.body) {
+        throw new Error("Missing chat response stream");
       }
 
-      const replyId = nextId.current++;
-      const content = data.content;
-      setMessages((current) => [
-        ...current,
-        { id: replyId, role: "assistant", content },
-      ]);
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+      let replyId: number | null = null;
+      let content = "";
+
+      const append = (text: string) => {
+        if (!text) return;
+        let id = replyId;
+        if (id === null) {
+          const newId = nextId.current++;
+          replyId = newId;
+          id = newId;
+          setStreamingId(newId);
+          setMessages((current) => [
+            ...current,
+            { id: newId, role: "assistant", content: "" },
+          ]);
+        }
+        content += text;
+        const messageId = id;
+        setMessages((current) =>
+          current.map((message) =>
+            message.id === messageId ? { ...message, content } : message,
+          ),
+        );
+      };
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        append(decoder.decode(value, { stream: true }));
+      }
+      append(decoder.decode());
+
+      if (replyId === null) {
+        throw new Error("Empty chat response");
+      }
     } catch {
       setError("Could not reach Voyager. Please try again.");
     } finally {
+      setStreamingId(null);
       setPending(false);
       inputRef.current?.focus();
     }
@@ -113,7 +144,7 @@ export default function Chat() {
           </div>
         ))}
 
-        {pending ? (
+        {pending && streamingId === null ? (
           <div className="flex justify-start">
             <div
               role="status"

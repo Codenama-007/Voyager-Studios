@@ -1,8 +1,9 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import StreamingResponse
 
-from message import reply_to
-from schemas import ChatRequest, ChatResponse
+from llm import reply_to
+from schemas import ChatRequest
 
 app = FastAPI()
 
@@ -20,5 +21,9 @@ async def health() -> dict[str, str]:
 
 
 @app.post("/chat")
-async def chat(payload: ChatRequest) -> ChatResponse:
-    return ChatResponse(content=reply_to(payload.message))
+async def chat(payload: ChatRequest) -> StreamingResponse:
+    return StreamingResponse(
+        reply_to(payload.message),
+        media_type="text/plain; charset=utf-8",
+        headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
+    )

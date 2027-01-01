@@ -49,7 +49,7 @@ pnpm start
 
 ## Backend
 
-The FastAPI app lives in `backend/main.py`. Schemas are in `backend/schemas.py`, and reply messages and matching logic are in `backend/message.py`.
+The FastAPI app lives in `backend/main.py`. Chat requests are handled by `backend/llm.py`. Retrieval code is in `backend/retrieval.py`, MongoDB handles are in `backend/db.py`, and settings are in `backend/config.py`.
 
 ### Setup
 
@@ -57,13 +57,32 @@ The FastAPI app lives in `backend/main.py`. Schemas are in `backend/schemas.py`,
 cd backend
 python -m venv venv
 venv\Scripts\python.exe -m pip install -r requirements.txt
+venv\Scripts\python.exe ingest.py
 venv\Scripts\python.exe -m uvicorn main:app --port 8000
 ```
+
+Put `.md` or `.txt` documents in `backend/docs/`, then run `ingest.py` again after changes.
+
+Environment variables (defaults shown):
+
+```env
+MONGO_URI=mongodb://127.0.0.1:27017
+MONGO_DB=voyager_rag
+OLLAMA_BASE_URL=http://127.0.0.1:11434
+OLLAMA_MODEL=llama3.2:3b
+EMBEDDING_MODEL=BAAI/bge-small-en-v1.5
+TOP_K=20
+FUSED_TOP_K=5
+RRF_K=60
+CACHE_THRESHOLD=0.92
+```
+
+After changing `EMBEDDING_MODEL`, clear `chunks` and `chats` in MongoDB and re-run `ingest.py`.
 
 Endpoints:
 
 - `GET /health` returns `{"status": "ok"}`.
-- `POST /chat` accepts `{"message": "I need a CRM"}` and returns `{"role": "assistant", "content": "..."}`.
+- `POST /chat` accepts `{"message": "I need a CRM"}` and streams the reply as plain text.
 
 Requests are validated with Pydantic: messages are trimmed and must be 1 to 600 characters.
 
@@ -71,9 +90,9 @@ CORS currently allows `http://localhost:3000` and `http://127.0.0.1:3000`.
 
 ## Chat behavior
 
-The frontend starts with an empty conversation and shows no starter prompts or welcome message. While a request is in flight, it displays the spinning Voyager logo and `Response is being processed` with animated dots. If the backend cannot be reached, it shows an error alert instead of a fake reply.
+The frontend starts with an empty conversation and shows no starter prompts or welcome message. While waiting for the first token, it displays the spinning Voyager logo and `Response is being processed` with animated dots. Reply text appears as it streams. If the backend cannot be reached, it shows an error alert instead of a fake reply.
 
-The backend currently chooses replies with keyword matching. This is intentional for now and marked with a `shortcut:` comment in `backend/message.py`; replace it with the planned Ollama/RAG pipeline later.
+The backend embeds the question, checks stored questions in MongoDB for a semantic cache hit, then runs dense vector search and BM25 keyword search over stored chunks. Both rankings are fused with Reciprocal Rank Fusion. The top chunks are passed to Ollama with `langchain-ollama`, and each generated question, embedding and answer is stored in the `chats` collection.
 
 ## Production notes
 
