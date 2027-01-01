@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voyager Studio — Company Documents</title>
+  <meta name="description" content="Downloadable plain-text company documents for Voyager Studio.">
+  <style>
+    :root {
+      --ink: #0b0b0b;
+      --paper: #eaeae7;
+      --signal: #1d3ee6;
+      --muted: #5d5d5a;
+      --line: rgba(11, 11, 11, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    main {
+      width: min(920px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: inherit;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .brand svg { width: 28px; height: 28px; display: block; }
+
+    .back {
+      color: var(--ink);
+      text-underline-offset: 4px;
+      font-size: 15px;
+    }
+
+    h1 {
+      margin: 56px 0 12px;
+      font-size: clamp(2.4rem, 7vw, 4.6rem);
+      line-height: 0.98;
+      letter-spacing: -0.045em;
+      font-weight: 500;
+      max-width: 12ch;
+    }
+
+    .lead {
+      margin: 0 0 40px;
+      max-width: 58ch;
+      font-size: 1.125rem;
+      color: var(--muted);
+    }
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    li {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: center;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .name {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--paper);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .download:hover,
+    .download:focus-visible {
+      background: var(--signal);
+      color: #fff;
+    }
+
+    .download:focus-visible,
+    .back:focus-visible,
+    .brand:focus-visible {
+      outline: 2px solid var(--signal);
+      outline-offset: 4px;
+    }
+
+    .note {
+      margin: 32px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      max-width: 64ch;
+    }
+
+    @media (max-width: 640px) {
+      li { grid-template-columns: 1fr; gap: 14px; align-items: start; }
+      .download { justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="top">
+      <a class="brand" href="/" aria-label="Voyager home">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="34" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-dasharray="170 43.6"></circle>
+          <circle cx="77.5" cy="29.1" r="6.5" fill="currentColor"></circle>
+        </svg>
+        <span>Voyager</span>
+      </a>
+      <a class="back" href="/">Back to website</a>
+    </div>
+
+    <h1>Company documents</h1>
+    <p class="lead">Plain-text references covering Voyager Studio, its services, process, website and selected client work. Click a button to download the file.</p>
+
+    <ul>
+      <li>
+        <span>
+          <span class="name">Company Profile</span>
+          <span class="meta">Who Voyager is, what it builds, how it works and how to get in touch.</span>
+        </span>
+        <a class="download" href="/docs/01-voyager-studio-company-profile.txt" download>Download .txt</a>
+      </li>
+      <li>
+        <span>
+          <span class="name">Services Guide</span>
+          <span class="meta">Software and brand services, with the scope of each offering.</span>
+        </span>
+        <a class="download" href="/docs/02-voyager-studio-services-guide.txt" download>Download .txt</a>
+      </li>
+      <li>
+        <span>
+          <span class="name">Engagement Process</span>
+          <span class="meta">Discover, Build, Launch and Long haul, plus what clients should bring to a first call.</span>
+        </span>
+        <a class="download" href="/docs/03-voyager-studio-engagement-process.txt" download>Download .txt</a>
+      </li>
+      <li>
+        <span>
+          <span class="name">Website Content and Brand Reference</span>
+          <span class="meta">Pages, copy, colours, typography and visual language used across the site.</span>
+        </span>
+        <a class="download" href="/docs/04-voyager-studio-website-content-and-brand.txt" download>Download .txt</a>
+      </li>
+      <li>
+        <span>
+          <span class="name">Website Technical Handover</span>
+          <span class="meta">Stack, routes, interactions, chat backend, setup steps and deployment checklist.</span>
+        </span>
+        <a class="download" href="/docs/05-voyager-studio-website-technical-handover.txt" download>Download .txt</a>
+      </li>
+      <li>
+        <span>
+          <span class="name">Client and Project Profiles</span>
+          <span class="meta">Short profiles of the Ceragres and Internest Realty projects shown on the site.</span>
+        </span>
+        <a class="download" href="/docs/06-voyager-studio-client-and-project-profiles.txt" download>Download .txt</a>
+      </li>
+    </ul>
+
+    <p class="note">These documents are plain UTF-8 text files. They open in any text editor and can be attached to emails or proposals.</p>
+  </main>
+</body>
+</html>

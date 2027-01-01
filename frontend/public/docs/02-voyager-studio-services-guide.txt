@@ -1,0 +1,91 @@
+VOYAGER STUDIO - SERVICES GUIDE
+===============================
+Last updated: 1 January 2027
+Website: https://www.voyagerstudio.in
+Email: voyagertalk@gmail.com
+
+
+OVERVIEW
+--------
+Voyager Studio provides software, brand and web services for businesses in
+India, Canada and Europe. Projects are scoped separately for each client. The
+studio starts with a written scope and estimate, then builds in short cycles
+with working software shown every week or two.
+
+
+SOFTWARE SERVICES
+-----------------
+1. CRM systems
+   Custom CRMs built around how a sales team already works. We map the pipeline,
+   hand-offs and reports managers actually use, then build the system around
+   them. Leads, deals, follow-ups and customer history sit in one place and
+   connect to the tools the company already uses.
+
+2. HRMS
+   An HR system shaped around a company's policies rather than a vendor's
+   defaults. Covers employee records, attendance, leave, payroll inputs and
+   approvals, with the access rules and audit trail the company needs.
+
+3. Billing systems
+   Billing software that follows the way a company actually charges. Covers
+   quotes, invoices, part payments, credit notes and reminders. Every payment
+   is recorded against the right customer so the accounts team can see what is
+   due and what has been received.
+
+4. Mobile apps
+   Apps for customers or for staff working away from a desk. Built once for
+   iOS and Android and connected to existing systems. Voyager also handles
+   store submission and keeps the app current.
+
+5. AI-integrated apps
+   AI added where it saves real time: search across company records,
+   assistants inside existing tools, and automations that draft, sort and
+   summarise information.
+
+6. Custom AI on your data
+   Assistants that answer from a company's own documents, policies and records.
+   Replies are grounded in those sources and show where information came from.
+   Data stays in an environment the company controls.
+
+7. Websites
+   Websites that load quickly, read clearly and are easy for a team to update.
+   Covers design, copy structure, development and launch, plus analytics for
+   seeing what is working.
+
+
+BRAND AND PRESENCE SERVICES
+---------------------------
+1. Brand identity and cards
+   Logo, colour palette and typeface chosen for the company, then applied to
+   visiting cards, letterheads and email signatures.
+
+2. Brand posts and creatives
+   Posts, carousels and campaign creatives designed in the company's colours
+   and fonts. Teams can receive reusable templates, or Voyager can design each
+   piece.
+
+3. X and LinkedIn handling
+   Voyager plans, writes and publishes content for a company on X and LinkedIn,
+   and replies to comments and messages. The client approves the monthly plan
+   and sees what reached people.
+
+
+TYPICAL ENGAGEMENT DETAILS
+--------------------------
+- Discovery: Voyager learns the business, users, current workflow and key
+  numbers.
+- Scope: written scope and estimate provided before development begins.
+- Delivery: short build cycles with working software every one to two weeks.
+- Launch: testing with real users and data, migration from the old system,
+  team training and go-live support.
+- After launch: support, fixes and new features on an ongoing plan.
+
+Timelines, stack choices and budgets depend on the project. Voyager replies to
+new enquiries within one working day.
+
+
+CONTACT
+-------
+Email: voyagertalk@gmail.com
+Start a project: https://www.voyagerstudio.in/contact
+Chat page: https://www.voyagerstudio.in/chat

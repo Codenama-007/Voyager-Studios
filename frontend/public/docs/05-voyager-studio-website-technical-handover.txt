@@ -1,0 +1,150 @@
+VOYAGER STUDIO - WEBSITE TECHNICAL HANDOVER
+===========================================
+Last updated: 1 January 2027
+Project: Voyager Studio marketing site and chat
+Live site reference: https://www.voyagerstudio.in
+
+
+OVERVIEW
+--------
+The public website is a Next.js App Router project with a FastAPI chat backend.
+It contains the home page, About page, Contact page and a full-height chat page.
+The site is designed to be static where possible; only the chat widget depends
+on a live API.
+
+Repository layout (root):
+- frontend/   Next.js 16 application
+- backend/    FastAPI service for chat
+- prompts/    Implementation notes and source brief
+- README.md   Setup overview
+
+
+FRONTEND STACK
+---------------
+- Next.js 16.5.3 (App Router, Turbopack)
+- React 19.3.1
+- Tailwind CSS 4.3.3
+- TypeScript
+- pnpm package manager
+- Self-hosted Inter variable font via next/font/local
+- No UI component library
+
+
+ROUTES
+------
+/         Home
+/about    Studio information and selected work
+/contact  Contact details and email guidance
+/chat     Full-height chat interface
+/docs/*   Plain-text company documents (this folder)
+ 
+Home page sections:
+- Intro preloader (home only, skipped for reduced motion and after first visit)
+- Hero with heading, lead, probe, signal path and primary CTA
+- Laptop image
+- What we build (Software / Brand & presence)
+- Selected work (Ceragres, Internest Realty)
+- How we work (four-step accordion)
+- Closing CTA
+- Site footer
+
+
+KEY INTERACTIONS
+----------------
+- Intro preloader: deterministic 2.65s sequence; skip via reduced-motion; shown
+  once per browser session (sessionStorage key: voyager-intro-seen).
+- Fixed header: transparent over the home hero, then glass with backdrop blur.
+  Non-home pages always use the glass header.
+- Mobile menu: full-screen dialog below the nav, body scroll lock, Escape close,
+  focus moved to first link.
+- Work list: on desktop hover, a pointer-following preview image appears; mobile
+  rows show the image inline.
+- Process accordion: expands one step at a time with accessible button,
+  aria-expanded and aria-controls.
+- Trajectory SVG: desktop-only scroll-linked rail that follows the page geometry
+  from the hero heading through the primary CTA loop.
+- Reduced-motion preferences disable non-essential animation and the intro.
+- Back-to-top control and live Mumbai clock in the footer.
+
+
+BACKEND AND CHAT
+----------------
+The chat backend is a FastAPI app in backend/.
+
+Endpoints:
+- GET /health -> {"status":"ok"}
+- POST /chat -> accepts {"message":"..."} and returns
+  {"role":"assistant","content":"..."}
+
+Rules:
+- Messages are trimmed and must be 1 to 600 characters.
+- CORS allows http://localhost:3000 and http://127.0.0.1:3000 by default.
+- Current replies use keyword matching in backend/message.py.
+- A shortcut comment marks the keyword matcher for replacement with an
+  Ollama/RAG pipeline later.
+
+Environment variable for frontend:
+- NEXT_PUBLIC_API_URL (example: http://127.0.0.1:8000)
+This value is baked into the client bundle at build time. Set the public
+backend URL before running a production build.
+
+
+LOCAL SETUP
+-----------
+Frontend:
+  cd frontend
+  pnpm install
+  pnpm dev
+  # http://localhost:3000
+
+Backend:
+  cd backend
+  python -m venv venv
+  venv\Scripts\python.exe -m pip install -r requirements.txt
+  venv\Scripts\python.exe -m uvicorn main:app --port 8000
+
+Production checks:
+  cd frontend
+  pnpm build
+  pnpm start
+
+
+CONTENT AND ASSET LOCATIONS
+---------------------------
+- Global styles and design tokens: frontend/app/globals.css
+- Root layout, metadata, intro bootstrap: frontend/app/layout.tsx
+- Home page content: frontend/app/page.tsx
+- About content: frontend/app/about/page.tsx
+- Contact content: frontend/app/contact/page.tsx
+- Chat page: frontend/app/chat/page.tsx
+- Reusable components: frontend/components/
+- Public images: frontend/public/images, /projects, /patterns
+- Downloadable company documents: frontend/public/docs/
+- Open Graph image: frontend/public/opengraph-image.png
+
+The site has no CMS. Text, project rows and images are edited in the source
+files above, then committed and deployed.
+
+
+ACCESSIBILITY AND MOTION NOTES
+------------------------------
+- Skip-to-content link is the first focusable element.
+- Mobile menu uses role="dialog", aria-modal="true", inert when closed.
+- Process panels use inert and aria-controls for collapsed content.
+- External project links include "opens in a new tab" screen-reader text.
+- Focus-visible styles are required; do not remove them when changing styles.
+- Media query prefers-reduced-motion stops intro and transitions.
+
+If editing animations or layout, check both desktop and narrow mobile widths and
+confirm that no horizontal scroll appears.
+
+
+DEPLOYMENT CHECKLIST
+--------------------
+1. Set NEXT_PUBLIC_API_URL to the public backend URL.
+2. Run pnpm build and fix any TypeScript or route errors.
+3. Confirm /, /about, /contact, /chat and /docs/ files return 200.
+4. Confirm metadata and Open Graph image URLs match the production domain.
+5. Confirm chat backend CORS includes the production frontend origin.
+6. Verify the contact email link and social links.
+7. Keep /public/docs files plain text and UTF-8 compatible.

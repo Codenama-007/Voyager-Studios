@@ -1,0 +1,121 @@
+VOYAGER STUDIO - WEBSITE CONTENT AND BRAND REFERENCE
+====================================================
+Last updated: 1 January 2027
+Website: https://www.voyagerstudio.in
+
+
+PURPOSE
+-------
+A short reference for the copy, pages and visual identity used on the Voyager
+Studio website and related company materials.
+
+
+SITE PAGES
+----------
+Home (/)
+- Hero: "Software that goes the distance."
+- Supporting line: "We design, build and look after the software your business
+  runs on, and stay with it long after launch."
+- Sections: hero, laptop image, "What we build", "Selected work", "How we
+  work", closing call to action, footer.
+
+About (/about)
+- Title: "About Voyager | Software Studio in Mumbai"
+- Content: services list, location (Mumbai, India), clients in India, Canada
+  and Europe, the Voyager 1 story, detailed services, work abroad (Ceragres
+  and Internest Realty), and "Who runs Voyager".
+
+Contact (/contact)
+- Title: "Contact Voyager | Start a Project"
+- Primary action: email voyagertalk@gmail.com
+- Details: studio in Mumbai, India; response within one working day; clients
+  in India, Canada and Europe.
+- Guidance on what to include in an email.
+
+Chat (/chat)
+- Title: "Chat with Voyager | Start a Conversation"
+- Short assistant for questions about CRMs, HRMS, billing systems, mobile apps,
+  AI-integrated apps and websites. The assistant points detailed enquiries to
+  email.
+
+
+CORE VOICE AND TONE
+-------------------
+- Direct, calm and practical.
+- Short sentences. Concrete nouns. No hype or jargon.
+- Explains what the studio does and how it works, not just what it believes.
+- Uses British/Indian English spellings where relevant: colours, favourites,
+  kilometres, practise (verb).
+- Refers to the company as "we" and "Voyager" (not "Voyager Studios" in public
+  site copy).
+
+
+KEY COPY
+--------
+Tagline:
+  Software that goes the distance.
+
+Positioning:
+  Custom CRMs, HRMS, business web apps and websites. Based in Mumbai, working
+  worldwide.
+
+Footer line:
+  We go the distance with you.
+
+What we build intro:
+  Everything a company needs to exist, run and be seen: the systems behind it
+  and the brand in front of it.
+
+How we work intro:
+  No hand-off at the end and no disappearing act. The people who scope your
+  project are the ones who build it, launch it and look after it.
+
+Who runs Voyager:
+  Voyager is run by a small team of experienced engineers and designers who
+  have built and maintained business software for years.
+
+
+VISUAL IDENTITY
+---------------
+Primary colours:
+- Ink: #0b0b0b
+- Paper: #eaeae7
+- Signal blue: #1d3ee6
+- Space: #050814
+
+Typography:
+- Inter variable font, self-hosted as inter-latin.woff2.
+- Display headlines are tightly tracked and set in sentence case.
+- Eyebrow/meta labels are small and restrained.
+- Body copy stays readable at 16-20px depending on device.
+
+Graphic language:
+- Voyager 1 probe illustration and dotted signal paths.
+- A single trajectory rail that runs down the page on desktop.
+- Blue signal field/blobs on dark hero areas.
+- Fine hairline rules, generous grid, 12-column layout.
+- Small "1977" callback and "VOYAGER 1 / Launched 1977. Still going." labels.
+
+Logo:
+- Circular arc mark with a small dot at the upper right, representing the
+  Voyager probe's path. It rotates on hover on desktop.
+- Wordmark: "Voyager", medium weight, set in Inter.
+- App icons and favicons use the same mark.
+
+
+ASSETS
+------
+Public image assets used on the site:
+- /images/laptop-hand.jpg
+- /projects/ceragres.png
+- /projects/internest-realty.png
+- /patterns/topo.svg
+- /opengraph-image.png
+
+
+SOCIAL HANDLES
+--------------
+Instagram: @voyager.software
+LinkedIn: /company/voyager1977
+X: @voyager_studio_
+Facebook: Voyager profile (id=61597232747092)

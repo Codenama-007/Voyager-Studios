@@ -206,6 +206,10 @@ img {
 }
 
 @media (min-width: 768px) {
+  .vy-bar.nav-top .vy-nav-link {
+    color: var(--color-paper);
+  }
+
   .vy-bar.nav-top .vy-pill {
     --pill: var(--color-paper);
     --pill-text: var(--color-ink);

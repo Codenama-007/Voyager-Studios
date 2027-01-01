@@ -1,0 +1,95 @@
+VOYAGER STUDIO - CLIENT AND PROJECT PROFILES
+============================================
+Last updated: 1 January 2027
+Website: https://www.voyagerstudio.in
+
+
+OVERVIEW
+--------
+Voyager Studio presents two recent website projects on its public site. Both
+are shown in the "Selected work" section on the home page and in "Work abroad"
+on the About page. Each row opens the client's live website in a new tab.
+
+The details below are taken from the public Voyager Studio website. They are
+written as a short reference for proposals, introductions and portfolio use.
+
+
+PROJECT 1: CERAGRES
+-------------------
+Name: Ceragres
+Industry: Home improvement and building materials
+Location: Quebec, Canada
+Year shown: 2026
+Live site: https://www.ceragres.ca/
+
+What the company does:
+Ceragres sells tiles, countertops and kitchen and bathroom fittings across
+Quebec.
+
+What Voyager built:
+Voyager designed and built a new website for Ceragres. The site presents the
+full product range clearly and makes it easy for homeowners and trade buyers to
+get in touch.
+
+Scope: Website design and development
+Preview image: /projects/ceragres.png (2880 x 1556)
+
+Public description:
+"Ceragres sells tiles, countertops and kitchen and bathroom fittings across
+Quebec. We designed and built a new website that presents the full range
+clearly and makes it easy for homeowners and trade buyers to get in touch."
+
+Project row text:
+"Building materials retail, Quebec, Canada"
+
+
+PROJECT 2: INTERNEST REALTY
+---------------------------
+Name: Internest Realty
+Industry: Real estate
+Location: Hungary
+Year shown: 2026
+Live site: https://internestrealty.com/en/
+
+What the company does:
+Internest Realty helps international buyers find property in Hungary.
+
+What Voyager built:
+Voyager built a clear, considered website that puts listings, locations and the
+buying process within easy reach for international buyers.
+
+Scope: Website design and development
+Preview image: /projects/internest-realty.png (2880 x 1552)
+
+Public description:
+"Internest Realty helps international buyers find property in Hungary. We built
+a clear, considered website that puts listings, locations and the buying
+process within easy reach."
+
+Project row text:
+"International property brokerage, Hungary"
+
+
+HOW THE PROJECTS ARE PRESENTED ON THE SITE
+------------------------------------------
+- Home page "Selected work" heading: "Recent launches. Each opens the live
+  site."
+- Two rows: Ceragres and Internest Realty, each with industry/location meta and
+  year.
+- Desktop hover shows a floating preview image; mobile rows include the image
+  inline.
+- About page "Work abroad" repeats each project with a large screenshot,
+  description, industry, location, scope and a link to the live site.
+
+For new project profiles, keep the same facts only: company name, industry,
+location, year, scope, a two-sentence description and a link. Do not add
+metrics, testimonials or claims that the client has not approved.
+
+
+RELATED DOCUMENTS
+-----------------
+- 01-voyager-studio-company-profile.txt
+- 02-voyager-studio-services-guide.txt
+- 03-voyager-studio-engagement-process.txt
+- 04-voyager-studio-website-content-and-brand.txt
+- 05-voyager-studio-website-technical-handover.txt

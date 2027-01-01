@@ -18,6 +18,7 @@
 /backend/.venv/
 /backend/env/
 /backend/ENV/
+/backend/docs/
 /backend/*.egg-info/
 
 # Frontend: Node.js and Next.js

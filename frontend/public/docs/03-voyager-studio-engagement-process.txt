@@ -1,0 +1,94 @@
+VOYAGER STUDIO - ENGAGEMENT PROCESS
+===================================
+Last updated: 1 January 2027
+Website: https://www.voyagerstudio.in
+Email: voyagertalk@gmail.com
+
+
+PURPOSE OF THIS DOCUMENT
+------------------------
+This document explains how Voyager Studio runs a project, from the first
+conversation through long-term support. It is written for prospective clients
+and for team members who need a simple reference.
+
+
+1. DISCOVER
+-----------
+Voyager starts by learning the business:
+- Who will use the software
+- How those people work today
+- Which numbers and reports matter
+- What is not working in the current setup
+
+Before anything is built, the client receives:
+- A written scope
+- An estimate
+
+No development starts until scope, timeline and budget are agreed.
+
+
+2. BUILD
+--------
+Design and development run in short cycles. Every week or two the client sees
+working software instead of slides. Feedback from each review shape what comes
+next.
+
+Clients work directly with the people building the product. There are no
+account managers in between and no hand-offs to another team.
+
+
+3. LAUNCH
+---------
+Before launch, Voyager:
+- Tests with real users and real data
+- Moves the client over from the old system
+- Trains the client's team
+- Goes live with Voyager on call
+
+The aim is a clean switchover, not a big-bang release with nobody available.
+
+
+4. LONG HAUL
+------------
+After launch Voyager stays. Support, fixes and new features continue for years
+on a plan that matches how much the client needs the studio.
+
+This ongoing relationship is central to the Voyager name: systems are built to
+be relied on for years and improved as the business changes.
+
+
+COMMUNICATION AND RESPONSE TIMES
+--------------------------------
+- New enquiries are answered within one working day.
+- After the first reply, scope, timeline and budget are agreed before work
+  begins.
+- Status is visible through regular working software, not only status reports.
+
+
+WHAT THE CLIENT SHOULD BRING TO THE FIRST CALL
+----------------------------------------------
+- The system or service needed, such as a CRM, HRMS, website or app
+- What the team uses today and what is not working
+- Any deadline or launch date already in mind
+- A rough budget, if one exists. If not, Voyager helps shape it.
+- Who will use the system day to day
+
+
+WHAT VOYAGER NEEDS FROM A CLIENT DURING A PROJECT
+-------------------------------------------------
+- Access to the people who understand the current workflow
+- A decision-maker who can approve scope changes
+- Sample data and access to existing tools where integration is needed
+- Time for short review cycles
+- Honest feedback on what is shown
+
+
+PRICING AND TIMELINES
+---------------------
+Every project is scoped separately. Voyager does not publish fixed package
+prices. Timelines depend on scope and are agreed before work starts. Typical
+timelines shown for reference on the studio's detailed services page include
+several weeks to a few months depending on the system.
+
+To discuss a project, email voyagertalk@gmail.com with a few details, or use
+https://www.voyagerstudio.in/contact.
