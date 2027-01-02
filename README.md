@@ -94,6 +94,14 @@ The frontend starts with an empty conversation and shows no starter prompts or w
 
 The backend embeds the question, checks stored questions in MongoDB for a semantic cache hit, then runs dense vector search and BM25 keyword search over stored chunks. Both rankings are fused with Reciprocal Rank Fusion. The top chunks are passed to Ollama with `langchain-ollama`, and each generated question, embedding and answer is stored in the `chats` collection.
 
+`backend/guardrails.py` checks incoming messages for common prompt-injection and instruction-extraction patterns before embedding. Blocked messages receive a polite refusal and skip embedding, retrieval, the LLM call, and chat storage.
+
+Run backend tests from `backend`:
+
+```powershell
+.\venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
 ## Production notes
 
 - Set `NEXT_PUBLIC_API_URL` to the public backend URL before building. It is baked into the client bundle at build time.
